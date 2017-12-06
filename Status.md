@@ -1,8 +1,8 @@
-Status                  | Paper   | Title
------------------------ | ------- | --------------------------------------------------
-<ul><li>- [ ]</li></ul> | [N3545] | An Incremental Improvement to `integral_constant`
-<ul><li>- [ ]</li></ul> | [N3655] | TransformationTraits Redux, v2
-<ul><li>- [ ]</li></ul> | [N3658] | Compile-time integer sequences
+Status                   | Paper   | Title
+------------------------ | ------- | --------------------------------------------------
+<ul><li> -[ ]</li></ul> | [N3545] | An Incremental Improvement to `integral_constant`
+<ul><li> -[ ]</li></ul> | [N3655] | TransformationTraits Redux, v2
+<ul><li> -[ ]</li></ul> | [N3658] | Compile-time integer sequences
 
 [N3545]: https://wg21.link/n3545
 [N3655]: https://wg21.link/n3655
